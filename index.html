@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>visor 360</title>
+
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      font-family: sans-serif;
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 10;
+    }
+
+    .modal-content {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      max-width: 400px;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2>Hotspot</h2>
+      <p>Haz clic en el cubo interactivo.</p>
+      <p>Este contenido podría ser información, imágenes o links.</p>
+      <p>Haz clic fuera del cuadro para cerrar.</p>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+
+</body>
+
+</html>
